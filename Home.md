@@ -31,7 +31,6 @@ While each user is validated with their cell phone and credit card number, it's 
 
 Since any software is susceptible to hacking, it's HIGHLY RECOMMENDED that you have a hardware lockout on on your door controller that will limit access to the space even when the app is requesting access.  In fact, the app currently does not have user time restrictions built in.  Therefore, the app could allow unintended access to your space if you don't have a hardware lockout.  
 
-HARDWARE: 
-This app will call a secret URL on door controller to open your doors electronically.  In our installation we used a microcontroller called [ioBridge](http://iobridge.com/) because it's easy to setup.  Unfortunately, I just noted (like many startups these days) the ioBridge store is closed. In any case, you can use other microcontrollers like Arduino, ThinkSpeak and      
+[HARDWARE INSTALLATION](HARDWARE INSTALLATION)
 
 TO BE CONTINUED>>>>> 
