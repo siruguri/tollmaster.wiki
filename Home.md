@@ -33,4 +33,5 @@ Since any software is susceptible to hacking, it's HIGHLY RECOMMENDED that you h
 
 [HARDWARE INSTALLATION](HARDWARE INSTALLATION)
 
-TO BE CONTINUED>>>>> 
+TO BE CONTINUED>>>>>  email Darren via the nomadawhat.com website for more information in the meantime.  
+
